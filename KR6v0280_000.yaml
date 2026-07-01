@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0280/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿鹿交村七十人等造石室像記
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0076.xml
+    old_id: I01n0076
+hash: sha256:566ccb7a741943ea745f6d77338132cc8cec0e4828a4369410b82d21db0f5fef

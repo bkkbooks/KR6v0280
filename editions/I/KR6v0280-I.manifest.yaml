@@ -1,0 +1,38 @@
+canonical_identifier: bkk:krp/KR6v0280/I/v1
+canonical_location: https://kanripo.org/bkk/KR6v0280/I/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 阿鹿交村七十人等造石室像記
+  identifiers:
+    krp: KR6v0280
+    cbeta: I01n0076
+    cbeta_old_id: I01n0076
+    authorityid: CA0008211
+    json_key: I0076
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0076.xml
+    old_id: I01n0076
+  edition:
+    short: I
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0280_000-I.yaml, hash: 'sha256:566ccb7a741943ea745f6d77338132cc8cec0e4828a4369410b82d21db0f5fef'}
+  - {seq: 1, filename: KR6v0280_001-I.yaml, hash: 'sha256:9d907e2ee0dca90982b04419fde6614b3ccf74c7b6c65ae96cff84bf756ecf3c'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0280_000-I.markers.yaml, hash: 'sha256:66cf6043c28328f0eac5b44cc4cdcc5bba01dbf2889561374ae6e96eaa38fe27'}
+  - {seq: 1, role: markers, filename: assets/KR6v0280_001-I.markers.yaml, hash: 'sha256:14a72cac2179e4758a92504b99ceafd1c80e7b696aa4bd7f4973944b1466d2e5'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0280_I_001-juan-start
+    span:
+    - body
+    - 0
+    - 764
+  label: 阿鹿交村七十人等造石室像記
+  type: juan
+  level: 1
+hash: sha256:1c7b896190caac104743c7304174495c3ae462ffa9f848c8484b0e035e16ad42
