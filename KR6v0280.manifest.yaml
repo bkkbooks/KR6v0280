@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0280_000.yaml, hash: 'sha256:566ccb7a741943ea745f6d77338132cc8cec0e4828a4369410b82d21db0f5fef'}
-  - {seq: 1, filename: KR6v0280_001.yaml, hash: 'sha256:93d3defe49964d2767c89c926a496813e2f62e6be80e4bd9d39484241a282c53'}
+  - {seq: 1, filename: KR6v0280_001.yaml, hash: 'sha256:9d907e2ee0dca90982b04419fde6614b3ccf74c7b6c65ae96cff84bf756ecf3c'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0280_001.markers.yaml, hash: 'sha256:f63e9087b87f754cb60b6e550f3f4f6a6db58118cf0fdddb82ec037758739713'}
+  - {seq: 0, role: markers, filename: assets/KR6v0280_000.markers.yaml, hash: 'sha256:8f452212ec70503d2f8ce7aefd73488d61c31b3d3d0cc111e4530f2115c07159'}
+  - {seq: 1, role: markers, filename: assets/KR6v0280_001.markers.yaml, hash: 'sha256:3fdcb0155740ac21c92e64adcefbaf1fa82318d9eb5578a89507f55aea0285c6'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 阿鹿交村七十人等造石室像記
   type: juan
   level: 1
-hash: sha256:ae8a99a3f66bd503a47336dbc5011532a8ba12a8d3cc63a33a23ac0e33a99222
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:c3c3a416f2d3feaa94c8c394179228f7fa6973f9ec91846397df7d16b59ad682
