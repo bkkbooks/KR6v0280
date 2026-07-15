@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0280/v1
 canonical_location: https://kanripo.org/bkk/KR6v0280/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 阿鹿交村七十人等造石室像記
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0280_000.yaml, hash: 'sha256:566ccb7a741943ea745f6d77338132cc8cec0e4828a4369410b82d21db0f5fef'}
-  - {seq: 1, filename: KR6v0280_001.yaml, hash: 'sha256:9d907e2ee0dca90982b04419fde6614b3ccf74c7b6c65ae96cff84bf756ecf3c'}
+  - {seq: 1, filename: KR6v0280_001.yaml, hash: 'sha256:429557ce07dd5e9f216c57ae9dbedb8a4bfa9eb92d5a14232ad5d1f75666b814'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0280_000.markers.yaml, hash: 'sha256:8f452212ec70503d2f8ce7aefd73488d61c31b3d3d0cc111e4530f2115c07159'}
-  - {seq: 1, role: markers, filename: assets/KR6v0280_001.markers.yaml, hash: 'sha256:3fdcb0155740ac21c92e64adcefbaf1fa82318d9eb5578a89507f55aea0285c6'}
+  - {seq: 1, role: markers, filename: assets/KR6v0280_001.markers.yaml, hash: 'sha256:a860f5911a56313ebd224d5c2152ce0d4a6e8de2f68ffd42fbf315f2f18555f8'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 阿鹿交村七十人等造石室像記
   type: juan
   level: 1
-hash: sha256:c3c3a416f2d3feaa94c8c394179228f7fa6973f9ec91846397df7d16b59ad682
+hash: sha256:fa15cc23958c641b4dc1ea4c8c751e5e7d8bdce5229bfd371c458a92db6a81be
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
